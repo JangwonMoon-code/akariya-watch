@@ -1,6 +1,6 @@
 {
-  "hash": "5da134fc937a21adcc436dac90974fd6484b09c5717456f72cf818e6409d7758",
-  "checked_at": "2026-11-26 20:00:12",
+  "hash": "189f751d67f5235f2d8d90d4bdef06d10d03b7e07843b2e2091652861892df52",
+  "checked_at": "2026-11-30 11:54:21",
   "products": [
     {
       "pid": "151265212",
@@ -78,9 +78,9 @@
       "pid": "165231195",
       "name": "75011 4N",
       "url": "https://akariya-jishichi.co.jp/?pid=165231195",
-      "price": 0,
-      "sold_out": true,
-      "available": false
+      "price": 28600,
+      "sold_out": false,
+      "available": true
     },
     {
       "pid": "179885011",
