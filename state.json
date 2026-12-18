@@ -1,6 +1,6 @@
 {
-  "hash": "5b874e266450448e844dcbf2dbe59bcd6d6c131db4337a534e6d3f6a21841983",
-  "checked_at": "2026-12-18 22:59:21",
+  "hash": "0a695c8339d7e373f8c2b78e6f95ee7113ce3ae62b486d484eab78b7aa2bdd20",
+  "checked_at": "2026-12-19 03:41:51",
   "products": [
     {
       "pid": "151265212",
@@ -27,17 +27,17 @@
       "available": true
     },
     {
-      "pid": "151278311",
-      "name": "71307 55A+コード",
-      "url": "https://akariya-jishichi.co.jp/?pid=151278311",
-      "price": 27500,
-      "sold_out": false,
-      "available": true
-    },
-    {
       "pid": "151324828",
       "name": "75109 5A",
       "url": "https://akariya-jishichi.co.jp/?pid=151324828",
+      "price": 0,
+      "sold_out": true,
+      "available": false
+    },
+    {
+      "pid": "151324889",
+      "name": "75111 6A",
+      "url": "https://akariya-jishichi.co.jp/?pid=151324889",
       "price": 0,
       "sold_out": true,
       "available": false
@@ -70,9 +70,9 @@
       "pid": "165230171",
       "name": "75025 3X",
       "url": "https://akariya-jishichi.co.jp/?pid=165230171",
-      "price": 24200,
-      "sold_out": false,
-      "available": true
+      "price": 0,
+      "sold_out": true,
+      "available": false
     },
     {
       "pid": "165231195",
