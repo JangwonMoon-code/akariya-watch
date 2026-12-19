@@ -1,6 +1,6 @@
 {
-  "hash": "0a695c8339d7e373f8c2b78e6f95ee7113ce3ae62b486d484eab78b7aa2bdd20",
-  "checked_at": "2026-12-19 03:41:51",
+  "hash": "5da134fc937a21adcc436dac90974fd6484b09c5717456f72cf818e6409d7758",
+  "checked_at": "2026-12-19 10:29:05",
   "products": [
     {
       "pid": "151265212",
@@ -19,14 +19,6 @@
       "available": false
     },
     {
-      "pid": "151278310",
-      "name": "71306 45A+コード",
-      "url": "https://akariya-jishichi.co.jp/?pid=151278310",
-      "price": 22000,
-      "sold_out": false,
-      "available": true
-    },
-    {
       "pid": "151324828",
       "name": "75109 5A",
       "url": "https://akariya-jishichi.co.jp/?pid=151324828",
@@ -38,6 +30,14 @@
       "pid": "151324889",
       "name": "75111 6A",
       "url": "https://akariya-jishichi.co.jp/?pid=151324889",
+      "price": 0,
+      "sold_out": true,
+      "available": false
+    },
+    {
+      "pid": "151325104",
+      "name": "75206 UF1-XN",
+      "url": "https://akariya-jishichi.co.jp/?pid=151325104",
       "price": 0,
       "sold_out": true,
       "available": false
