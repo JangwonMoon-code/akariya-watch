@@ -1,7 +1,15 @@
 {
-  "hash": "93f02fbb5c544e9a03532fe020dffb9c4f4e9b4e4c96b4213daf638d1cb00896",
-  "checked_at": "2026-12-24 16:18:40",
+  "hash": "5f7737a4bf6a8565f1b2ef1390fde6bffe63309a5c80ded4f325ddd0df01f4a0",
+  "checked_at": "2026-12-24 23:55:34",
   "products": [
+    {
+      "pid": "151265212",
+      "name": "75015 22N",
+      "url": "https://akariya-jishichi.co.jp/?pid=151265212",
+      "price": 39600,
+      "sold_out": false,
+      "available": true
+    },
     {
       "pid": "151265215",
       "name": "75021 1P",
@@ -15,6 +23,22 @@
       "name": "71307 55A+コード",
       "url": "https://akariya-jishichi.co.jp/?pid=151278311",
       "price": 27500,
+      "sold_out": false,
+      "available": true
+    },
+    {
+      "pid": "151324828",
+      "name": "75109 5A",
+      "url": "https://akariya-jishichi.co.jp/?pid=151324828",
+      "price": 52800,
+      "sold_out": false,
+      "available": true
+    },
+    {
+      "pid": "151324889",
+      "name": "75111 6A",
+      "url": "https://akariya-jishichi.co.jp/?pid=151324889",
+      "price": 61600,
       "sold_out": false,
       "available": true
     },
@@ -35,9 +59,9 @@
       "available": false
     },
     {
-      "pid": "165230171",
-      "name": "75025 3X",
-      "url": "https://akariya-jishichi.co.jp/?pid=165230171",
+      "pid": "165230112",
+      "name": "75003 1AY",
+      "url": "https://akariya-jishichi.co.jp/?pid=165230112",
       "price": 0,
       "sold_out": true,
       "available": false
@@ -59,36 +83,12 @@
       "available": false
     },
     {
-      "pid": "165825400",
-      "name": "75026 5X",
-      "url": "https://akariya-jishichi.co.jp/?pid=165825400",
-      "price": 29700,
-      "sold_out": false,
-      "available": true
-    },
-    {
       "pid": "179885011",
       "name": "75901 コードハンガー",
       "url": "https://akariya-jishichi.co.jp/?pid=179885011",
       "price": 528,
       "sold_out": false,
       "available": true
-    },
-    {
-      "pid": "186922110",
-      "name": "75003 1AY",
-      "url": "https://akariya-jishichi.co.jp/?pid=186922110",
-      "price": 0,
-      "sold_out": true,
-      "available": false
-    },
-    {
-      "pid": "186922114",
-      "name": "75015 22N",
-      "url": "https://akariya-jishichi.co.jp/?pid=186922114",
-      "price": 0,
-      "sold_out": true,
-      "available": false
     },
     {
       "pid": "190410680",
